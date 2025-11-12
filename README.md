@@ -1,3 +1,3 @@
 # NousiainenJamitesti
 
-TTESTI
+TESTI
